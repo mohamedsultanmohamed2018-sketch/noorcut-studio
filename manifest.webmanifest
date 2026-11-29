@@ -1,0 +1,21 @@
+{
+  "name": "Cutout AI: Background Remover",
+  "short_name": "Cutout AI",
+  "description": "Free, private AI background remover and photo studio that runs in your browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F9FAFB",
+  "theme_color": "#0D9488",
+  "lang": "en",
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
